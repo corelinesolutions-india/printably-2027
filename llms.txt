@@ -1,0 +1,12 @@
+# Printably
+
+Free 2027 printable calendar and planner generator.
+
+## Hubs
+- /
+- /2027-calendar-with-holidays/
+- /2027-federal-holidays/
+- /uk/2027-calendar-bank-holidays/
+- /canada/2027-calendar-holidays/
+- /australia/2027-calendar-public-holidays/
+- /sources/
